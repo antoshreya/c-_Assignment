@@ -1,0 +1,6 @@
+﻿AppointmentId,PatientName,Amount,Status
+101,Anita,1500,Completed
+102,Ravi,2000,Pending
+103,Arun,1500,Completed
+104,Meena,1000,Pending
+105,Kiran,2000,Completed
