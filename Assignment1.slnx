@@ -1,0 +1,17 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path=".gitignore" />
+  </Folder>
+  <Project Path="../Assignment 15/Assignment 15.csproj" Id="8bec2773-4f75-47ac-914c-68cdc1cd7014" />
+  <Project Path="../CourseRosterApp/CourseRosterApp.csproj" Id="99e4137b-6142-4c6c-b1aa-b2b60e05b24e" />
+  <Project Path="../day12_assign/day12_assign.csproj" Id="99e4414f-f1fb-4821-8537-da75c297b8a9" />
+  <Project Path="../day13_assign/day13_assign.csproj" Id="7d2578c3-608d-4f58-b147-ed68474deedf" />
+  <Project Path="../Day18/Day18.csproj" Id="7daf3356-ec7d-4181-810a-ee797d275c37" />
+  <Project Path="../day20/day20.csproj" Id="e852274c-857d-4d37-aef6-e7f46188cf60" />
+  <Project Path="../day21/day21.csproj" Id="3e135aab-102d-44e2-81fb-96c531bd5a35" />
+  <Project Path="../day22/day22.csproj" Id="2e90ebae-2463-4d74-97ba-d025fa5028cd" />
+  <Project Path="../FeeDiscountEngine/FeeDiscountEngine.csproj" Id="f3d439ac-753a-49d7-8427-29366d632923" />
+  <Project Path="../HealthcareReporting/HealthcareReporting.csproj" Id="bb92571c-7bfe-4936-9ada-14996572b189" />
+  <Project Path="../LearnerProgressApp/LearnerProgressApp.csproj" Id="269790c4-c991-4f7c-a18f-45ea9ce08303" />
+  <Project Path="Assignment1.csproj" />
+</Solution>
